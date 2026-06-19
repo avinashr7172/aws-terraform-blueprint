@@ -1,0 +1,12 @@
+# Local .terraform directories containing plugins
+.terraform/
+
+# Hide local state files and backup history
+*.tfstate
+*.tfstate.backup
+*.tfvars
+.terraform.tfstate.lock.info
+
+# Ignore local execution logs and system files
+*.log
+.DS_Store
